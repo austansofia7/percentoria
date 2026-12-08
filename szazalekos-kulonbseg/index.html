@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Százalékos különbség kalkulátor</title>
+  <meta name="description" content="Két szám eltérése az átlagukhoz képest. 90 és 110 → 20%.">
+  <link rel="canonical" href="https://percentoria.com/szazalekos-kulonbseg/">
+  <meta name="theme-color" content="#7b4397">
+  <meta property="og:title" content="Százalékos különbség kalkulátor">
+  <meta property="og:description" content="Két szám eltérése az átlagukhoz képest. 90 és 110 → 20%.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://percentoria.com/szazalekos-kulonbseg/">
+  <meta property="og:locale" content="hu_HU">
+  <meta property="og:site_name" content="Percentoria">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip" href="#main">Ugrás a tartalomhoz</a>
+  <div class="info-bar">Nincs kiinduló · különbség ÷ átlag × 100</div>
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a class="logo" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#fdcc52"></rect><circle cx="11" cy="11" r="3.1" fill="none" stroke="#222" stroke-width="2"></circle><circle cx="21" cy="21" r="3.1" fill="none" stroke="#222" stroke-width="2"></circle><path d="M22.2 8.2 L9.8 23.8" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round"></path></svg><span>Percentoria</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menü
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
+      </button>
+      <ul id="site-menu" class="nav-menu">
+        <li><a href="../">Kalkulátor</a></li><li><a href="../pontszam-szazalek/">Pontszám</a></li><li><a href="../szazalekos-valtozas/">Változás</a></li><li><a href="../szazalekos-kulonbseg/" aria-current="page">Különbség</a></li><li><a href="../szazalek-keplet/">Képlet</a></li><li><a href="../mi-a-szazalek/">Százalék</a></li>
+      </ul>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero hero-short">
+      <div class="container">
+        <div class="hero-intro">
+          <h1>Százalékos különbség</h1>
+          <hr class="hero-rule">
+          <p class="lede">Ha egyik szám sem „régi” vagy „új”, az átlaghoz viszonyítod a távolságot.</p>
+        </div>
+        
+        <form class="calc" data-kind="difference" id="calc-diff">
+          <fieldset>
+            <legend>Két szám, nincs kiinduló és cél</legend>
+            <label class="field">
+              <span class="field-label" id="diff-a-label">Első szám</span>
+              <input id="diff-a" name="a" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="90" aria-labelledby="diff-a-label">
+            </label>
+            <p class="sentence">és</p>
+            <label class="field">
+              <span class="field-label" id="diff-b-label">Második szám</span>
+              <input id="diff-b" name="b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="110" aria-labelledby="diff-b-label">
+            </label>
+            <p class="calc-result"><span class="calc-result-label">Eredmény:</span> <span class="calc-value"></span></p>
+            <p class="calc-status"></p>
+            <p class="visually-hidden" data-live aria-live="polite"></p>
+            <button type="submit">Számolás</button>
+            <p class="calc-formula">|első − második| ÷ átlag × 100</p>
+          </fieldset>
+        </form>
+      </div>
+    </section>
+    
+    <article>
+      <section class="section band-white">
+        <div class="container prose">
+          <p>90 és 110 különbsége 20. Az átlag 100, ezért a százalékos különbség 20%. Felcserélésnél ugyanaz marad.</p>
+        </div>
+      </section>
+      <section class="section band-gold" id="keplet">
+        <div class="container prose">
+          <h2>Százalékos különbség képlet</h2>
+          <p>|90 − 110| = 20. 20 ÷ 100 × 100 = 20%.</p>
+          <p>A <a href="../szazalekos-valtozas/">változás kalkulátor</a> 90→110-re ~22,22%-ot ad, mert 20 ÷ 90. Más kérdés, más szám.</p>
+        </div>
+      </section>
+    </article>
+            
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">Percentoria</p>
+        <p>Ingyenes százalék kalkulátor. Írd be a két számot, nézd meg az eredményt és a képletet.</p>
+      </div>
+      <nav class="footer-col" aria-label="Kalkulátorok">
+        <p class="footer-title">Kalkulátorok</p>
+        <ul>
+          <li><a href="../">Százalék kalkulátor</a></li>
+          <li><a href="../pontszam-szazalek/">Pontszám</a></li>
+          <li><a href="../szazalekos-valtozas/">Változás</a></li>
+          <li><a href="../szazalekos-kulonbseg/">Különbség</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Útmutató">
+        <p class="footer-title">Útmutató</p>
+        <ul>
+          <li><a href="../szazalek-keplet/">Százalék képlet</a></li>
+          <li><a href="../mi-a-szazalek/">Mi a százalék?</a></li>
+          <li><a href="../rolunk/">Rólunk</a></li>
+          <li><a href="../sutik/">Sütik</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Források">
+        <p class="footer-title">Források</p>
+        <ul>
+          <li><a href="https://www.ksh.hu/">KSH</a></li>
+          <li><a href="https://nav.gov.hu/">NAV – áfa</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container">
+      <p class="legal">© 2026 Percentoria · percentoria.com</p>
+    </div>
+  </footer>
+  <script type="module" src="../js/main.js"></script>
+</body>
+</html>
